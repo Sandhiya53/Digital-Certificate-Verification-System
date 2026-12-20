@@ -54,10 +54,10 @@ The system helps users easily verify certificates and reduces the risk of fake c
 
 ## Project Developed By
 - Sandhiya R
-- Yogitha Lakshmi S
+
 
 ## Future Enhancement
 - QR Code-based certificate verification.
 - Online certificate verification.
 - Improved security and authentication.
-- 
+
