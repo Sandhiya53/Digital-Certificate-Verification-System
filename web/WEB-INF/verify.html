@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Certificate Verification</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f2f6ff;
+        }
+
+        /* HEADER */
+        .header {
+            background: #003366;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        /* CENTER BOX */
+        .container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 80vh;
+        }
+
+        .card {
+            background: white;
+            padding: 40px;
+            width: 420px;
+            border-radius: 12px;
+            box-shadow: 0px 0px 15px rgba(0,0,0,0.2);
+            text-align: center;
+        }
+
+        .card h2 {
+            color: #003366;
+            margin-bottom: 25px;
+        }
+
+        input[type="text"] {
+            width: 90%;
+            padding: 12px;
+            margin-bottom: 20px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            font-size: 14px;
+        }
+
+        input[type="submit"] {
+            background: #003366;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        input[type="submit"]:hover {
+            background: #001f4d;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <div class="header">
+        Digital Certificate Verification System
+    </div>
+
+    <!-- FORM CENTER -->
+    <div class="container">
+
+        <div class="card">
+
+            <h2>Verify Certificate</h2>
+
+            <form action="verify" method="post">
+
+                <input type="text" name="certId" placeholder="Enter Certificate ID" required>
+
+                <br>
+
+                <input type="submit" value="Verify">
+
+            </form>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
